@@ -7,32 +7,32 @@ import imagem5 from "../assets/imagem5.jpeg";
 import { Sparkles, Smile, Compass, BookOpen, Heart } from "lucide-react";
 
 export default function Menu() {
-  const mensagens = [
-    {
-      de: "Toya Costa",
-      texto:
-        "Feliz aniversário🎊🥳 minha madrinha,que Deus te abençoe e te protege sempre que possas alcançar todos os teus objectivos, amo-te muitooooooo...❤️",
-    },
-    {
-      de: "K7",
-      texto:
-        "Minha querida irmã, na verdade tia, mas a relação que temos é de irmãos, o amor que eu tenho por ti não está escrito, tenho-te como um espelho na minha vida, apesar das discussões, nos desentendimentos, sempre serás esta pessoa maravilhosa que eu amo, a pessoa que eu sempre vou stressar no meu dia-a-dia, amo-te muito meu amor, minha pilha, continues assim com este espírito, continues a ser esta mulher inteligente, e que não gosta de ser dependente de ninguém, amo-te, Ana.❤️",
-    },
-    {
-      de: "Camila Comilona",
-      texto: "Feliz aniversário, Ana!! (emoji de felicitação)❤️",
-    },
-    {
-      de: "Mosquito",
-      texto:
-        "Foste a melhor pessoa que eu conheci em toda a minha vida, palavras me faltam para descrever o quão grato sou por conhecer-te. Desejo tudo de bom em tua vida, muita paz (para eu poder tirar) e saúde acima de tudo... É com grande ânimo que ecrevo este texto para te felicitar pelos 18 anos, pois, a partir de hoje, começa uma nova jornada na tua vida, espero que possamos caminhar juntos e que eu possa fazer fazer parte dos teus próximos 100 aniversários, (100 anos a te irritar? Bem fixe ya). Feliz aniversário, minha leitora favorita!!❤️",
-    },
-    {
-      de: "Lissinha",
-      texto:
-        "Flores soltas ao vento. O amor pesa no peito.O teu sorriso é como o norte; com ele, nunca me perco.O teu amor não só me deu coragem, como também me fez desistir de pular do barco.Toda a angústia agora não passa de um barco naufragado, esquecido nas profundezas do oceano. Quem diria... A amizade é realmente tudo isso. Tudo de que eu precisava. Hoje, não tenho mais medo. Tenho com quem contar, e isso também vale para ti. Serei sempre mais uma a ajudar. E, na imensidão do mundo, saiba que, enquanto eu estiver aqui, sempre terás um lugar para onde voltar. Um lar... Não é isso que a amizade é? Casa, às vezes, é uma pessoa. Saiba que a minha sempre estará à tua espera, de portas abertas para te receber.",
-    },
-  ];
+//   const mensagens = [
+//     {
+//       de: "Toya Costa",
+//       texto:
+//         "Feliz aniversário🎊🥳 minha madrinha,que Deus te abençoe e te protege sempre que possas alcançar todos os teus objectivos, amo-te muitooooooo...❤️",
+//     },
+//     {
+//       de: "K7",
+//       texto:
+//         "Minha querida irmã, na verdade tia, mas a relação que temos é de irmãos, o amor que eu tenho por ti não está escrito, tenho-te como um espelho na minha vida, apesar das discussões, nos desentendimentos, sempre serás esta pessoa maravilhosa que eu amo, a pessoa que eu sempre vou stressar no meu dia-a-dia, amo-te muito meu amor, minha pilha, continues assim com este espírito, continues a ser esta mulher inteligente, e que não gosta de ser dependente de ninguém, amo-te, Ana.❤️",
+//     },
+//     {
+//       de: "Camila Comilona",
+//       texto: "Feliz aniversário, Ana!! (emoji de felicitação)❤️",
+//     },
+//     {
+//       de: "Mosquito",
+//       texto:
+//         "Foste a melhor pessoa que eu conheci em toda a minha vida, palavras me faltam para descrever o quão grato sou por conhecer-te. Desejo tudo de bom em tua vida, muita paz (para eu poder tirar) e saúde acima de tudo... É com grande ânimo que ecrevo este texto para te felicitar pelos 18 anos, pois, a partir de hoje, começa uma nova jornada na tua vida, espero que possamos caminhar juntos e que eu possa fazer fazer parte dos teus próximos 100 aniversários, (100 anos a te irritar? Bem fixe ya). Feliz aniversário, minha leitora favorita!!❤️",
+//     },
+//     {
+//       de: "Lissinha",
+//       texto:
+//         "Flores soltas ao vento. O amor pesa no peito.O teu sorriso é como o norte; com ele, nunca me perco.O teu amor não só me deu coragem, como também me fez desistir de pular do barco.Toda a angústia agora não passa de um barco naufragado, esquecido nas profundezas do oceano. Quem diria... A amizade é realmente tudo isso. Tudo de que eu precisava. Hoje, não tenho mais medo. Tenho com quem contar, e isso também vale para ti. Serei sempre mais uma a ajudar. E, na imensidão do mundo, saiba que, enquanto eu estiver aqui, sempre terás um lugar para onde voltar. Um lar... Não é isso que a amizade é? Casa, às vezes, é uma pessoa. Saiba que a minha sempre estará à tua espera, de portas abertas para te receber.",
+//     },
+//   ];
 
   return (
     <div className="menu-container">
