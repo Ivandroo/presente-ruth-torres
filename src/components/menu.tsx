@@ -88,6 +88,8 @@ export default function Menu() {
               <p>Aida</p>
               <p>Africano</p>
               <p>Kendrick</p>
+              <p>Elmer</p>
+              <p>Titi Rosita</p>
             </div>
           </div>
         </div>
