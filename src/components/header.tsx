@@ -57,7 +57,7 @@ export default function Header() {
             <div className="header-container">
                 <div className="header-logo">
                     <div className="header-logo-name">
-                        <h1>A</h1>
+                        <h1>R</h1>
                     </div>
                     <div className="header-logo-box">
                         <h2>Para o seu aniverário</h2>

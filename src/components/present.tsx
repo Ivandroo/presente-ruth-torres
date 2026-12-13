@@ -151,7 +151,7 @@ export default function Present() {
           </div>
           <div className="present-box-info">
             <h2> Função no mundo </h2>
-            <p>Fofocar com os mais próximos </p>
+            <p>Comer e irritar o Elmer</p>
           </div>
         </div>
       </div>
