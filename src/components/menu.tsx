@@ -155,136 +155,147 @@ export default function Menu() {
                 Talvez eu não diga isto vezes suficientes. Talvez até tente
                 dizê-lo algumas vezes, mas tu tens uma capacidade incrível de
                 transformar qualquer momento sério numa sessão de riso. E lá se
-                vai a minha coragem. Kkk. Mas hoje não tens como escapar. É o
+                vai a minha coragem. Kkk. <br /><br />
+                Mas hoje não tens como escapar. É o
                 teu aniversário e, desta vez, vais ter mesmo de me ouvir, nem
-                que seja através deste pequeno cantinho que preparei para ti.
+                que seja através deste pequeno cantinho que preparei para ti. <br />
                 Quero começar por te dizer que valorizo imenso tudo aquilo que
                 fazes por mim. Talvez não tenhas bem a noção da importância que
                 tens na minha vida, mas és muito mais importante do que
                 imaginas. E não quero que isto seja apenas mais uma daquelas
                 frases bonitas que se dizem em datas especiais. Quero que saibas
                 que é verdade, que penso nisso muitas vezes e que, mesmo quando
-                não digo, reparo em muita coisa. É engraçado pensar que nos
+                não digo, reparo em muita coisa.
+                <br /><br />
+                É engraçado pensar que nos
                 conhecemos há cinco anos. Cinco anos! E, durante todo esse
                 tempo, nunca nos olhámos desta maneira. Quer dizer, eu já te
                 achava bué gira e tal, não vou fingir que não. Mas eras só a
                 Ruth Agnes, estávamos em fases diferentes das nossas vidas e,
                 aparentemente, era assim que as coisas tinham de ser naquela
-                altura. Até que a vida decidiu dar uma volta interessante à
-                nossa história. Nos últimos dois meses começámos a aproximar-nos
+                altura. <br />
+                Até que a vida decidiu dar uma volta interessante à
+                nossa história. <br />
+                Nos últimos dois meses começámos a aproximar-nos
                 de outra maneira. Conversas, momentos, descobertas e aquela
                 sensação curiosa de começar a ver de forma diferente alguém que
                 já conhecemos há tanto tempo. De repente, deixaste de ser apenas
                 alguém que conhecia há cinco anos e passaste a ser alguém que
-                queria conhecer cada vez mais. E olha onde fomos parar:
+                queria conhecer cada vez mais.
+                <br /><br />
+                <strong>E olha onde fomos parar:</strong>
                 começámos a namorar precisamente no dia do meu aniversário, onze
                 dias antes do teu. Acho que foi uma das poucas vezes em que
                 recebi um presente sem precisar de abrir um embrulho. E,
-                sinceramente, foi um dos mais bonitos. Sei que, no início,
+                sinceramente, foi um dos mais bonitos.
+                <br /><br />
+                Sei que, no início,
                 tinhas as tuas inseguranças. Talvez não fosse fácil acreditar
                 que eu estava realmente disposto a levar isto a sério. Talvez
                 tivesses receio de criar expectativas e acabar por te desiludir.
                 Mas quero que percebas uma coisa: não estou aqui por
                 curiosidade, por passatempo ou porque simplesmente aconteceu.
                 Estou aqui porque gosto de ti, porque te admiro e porque quero
-                descobrir até onde podemos chegar juntos. Quero que as minhas
+                descobrir até onde podemos chegar juntos.
+                <br /><br />
+                Quero que as minhas
                 atitudes te mostrem aquilo que, às vezes, tenho dificuldade em
                 dizer. Quero que te sintas querida, respeitada, valorizada e,
-                acima de tudo, segura. Agora, falando um bocadinho sobre a
-                pessoa que és… Admiro-te muito. E não digo isso apenas porque és
+                acima de tudo, segura.
+                <br /> Agora, falando um bocadinho sobre a
+                pessoa que és… <br />
+                Admiro-te muito. E não digo isso apenas porque és
                 a minha namorada e agora tenho de te elogiar para manter a paz
-                na relação. Kkk. Admiro a tua inteligência, a maneira como
+                na relação. Kkk.
+                <br /><br /> Admiro a tua inteligência, a maneira como
                 pensas, a forma como observas o mundo e como encaras a vida.
                 Gosto de ouvir as tuas opiniões, de perceber como interpretas
                 determinadas situações e até de descobrir as pequenas diferenças
-                entre a tua maneira de ver as coisas e a minha. Há qualquer
+                entre a tua maneira de ver as coisas e a minha. <br /><br /> Há qualquer
                 coisa na tua personalidade que me chama particularmente a
                 atenção. Às vezes pareces uma mulher com uma experiência de vida
                 enorme, com uma maturidade que me faz esquecer a tua idade. Mas
                 depois fazes ou dizes alguma coisa e lembro-me imediatamente de
                 que ainda só vais fazer 22 anos. Kkk. E gosto disso. Gosto dessa
                 mistura entre a mulher inteligente e madura que és e a menina
-                divertida que aparece quando menos espero. E sim, acho-te
+                divertida que aparece quando menos espero. <br /><br /> E sim, acho-te
                 extremamente bonita. Aliás, provavelmente já sabes disso, embora
                 suspeite que nunca vais concordar completamente comigo. És
                 daquelas pessoas que consigo admirar mesmo nos momentos mais
-                simples, sem precisares de fazer absolutamente nada. Mas há um
-                pequeno problema: a tua relação com a comida. Eu não sei
+                simples, sem precisares de fazer absolutamente nada. <br /><br /> Mas há um
+                pequeno problema: a tua relação com a comida. <br /> Eu não sei
                 exactamente que tipo de acordo fizeste com o teu estômago, mas
                 aquilo não é normal. O teu estômago deve ter capacidade para
-                sete pessoas, no mínimo. Kkkkk. E é por isso que o nome Hamster
+                sete pessoas, no mínimo. Kkkkk. <br /><br /> E é por isso que o nome Hamster
                 te assenta tão bem. Aquelas bochechas enormes, a maneira como
                 comes e a capacidade de encontrares sempre espaço para mais
                 alguma coisa… És literalmente o meu hamster favorito. Aliás, se
                 algum dia desaparecer comida lá em casa, já sabemos onde
-                procurar. Mas sabes o que é engraçado? Até essas pequenas coisas
+                procurar. <br /><br /> Mas sabes o que é engraçado? Até essas pequenas coisas
                 me fazem gostar ainda mais de ti. São detalhes que talvez
                 pareçam insignificantes, mas que tornam a tua presença especial.
                 São essas particularidades que fazem com que sejas tu e não
-                outra pessoa qualquer. E há outra coisa que preciso de
+                outra pessoa qualquer. <br /><br /> E há outra coisa que preciso de
                 confessar: muitas vezes quero demonstrar-te muito mais do que
-                aquilo que demonstro. Às vezes olho para ti e tenho vontade de
+                aquilo que demonstro. <br /> Às vezes olho para ti e tenho vontade de
                 dizer tantas coisas. Quero que saibas o quanto te admiro, o
                 quanto gosto da tua companhia, o quanto és bonita aos meus olhos
-                e o quanto me sinto feliz por estarmos a viver isto. Parece que
+                e o quanto me sinto feliz por estarmos a viver isto. <br /><br /> Parece que
                 tenho de marcar uma reunião para conseguir ser romântico contigo
-                para não parecer a Disney. Kkk. Por isso, decidi escrever. Aqui
+                para não parecer a Disney. Kkk. <br /> Por isso, decidi escrever. Aqui
                 não me interrompes, não fazes aquela tua cara de quem está
-                prestes a rir e não me deixas com vergonha a meio de uma frase.
+                prestes a rir e não me deixas com vergonha a meio de uma frase. <br /><br />
                 Quero que saibas que não precisas de ser perfeita comigo. Não
                 precisas de estar sempre bem, de ter sempre uma resposta, de
                 esconder as tuas inseguranças ou de fingir que nada te afecta.
                 Quero conhecer-te por inteiro. Quero conhecer os teus dias bons
                 e os menos bons, os teus medos, os teus sonhos, as tuas manias e
-                até aquelas coisas que ainda não descobriste sobre ti mesma.
+                até aquelas coisas que ainda não descobriste sobre ti mesma. <br /><br />
                 Quero aprender contigo e também quero que possas aprender
                 comigo. Quero que possamos crescer sem deixar de ser nós mesmos.
                 Que haja espaço para conversas sérias, para discordâncias, para
                 brincadeiras sem sentido, para gargalhadas e para aqueles
-                momentos em que não precisamos de dizer absolutamente nada. Não
+                momentos em que não precisamos de dizer absolutamente nada. <br /><br /> Não
                 sei tudo aquilo que o futuro nos reserva, mas sei que gosto do
-                que estamos a construir. E quero cuidar disso. Hoje completas 22
+                que estamos a construir. E quero cuidar disso. <br /> Hoje completas 22
                 anos. Uma idade bonita, uma nova fase e tantos caminhos ainda
                 por descobrir. Desejo que este novo ciclo te traga oportunidades
                 incríveis, que consigas realizar os teus sonhos, que tenhas
                 saúde, tranquilidade e motivos suficientes para sorrir. Que
                 nunca te falte coragem para lutar pelo que queres e que nunca te
-                esqueças do valor que tens. Quero ver-te conquistar as tuas
+                esqueças do valor que tens. <br /><br /> Quero ver-te conquistar as tuas
                 coisas, alcançar os teus objectivos e tornar-te cada vez mais a
                 mulher que desejas ser. E quero ter a oportunidade de estar por
                 perto, não apenas nos momentos em que tudo corre bem, mas também
-                quando precisares de alguém que te lembre de que és capaz. E, já
+                quando precisares de alguém que te lembre de que és capaz. <br /> E, já
                 agora, espero que neste novo ano de vida consigas desenvolver
                 alguma capacidade de controlar esse apetite. Não estou a pedir
-                milagres, apenas alguma consideração pelo orçamento alimentar.
-                Kkkkk. Mas, acima de todas as brincadeiras, quero agradecer-te.
+                milagres, apenas alguma consideração pelo orçamento alimentar.Kkkkk.
+                <br /> Mas, acima de todas as brincadeiras, quero agradecer-te. <br /><br />
                 Obrigado por estes últimos meses, pela aproximação, pela
                 confiança, pelos momentos que já partilhámos e por me permitires
                 descobrir-te desta maneira. Obrigado por seres essa pessoa que,
                 sem precisar de fazer grandes coisas, consegue tornar os meus
-                dias diferentes. Talvez cinco anos tenham sido necessários para
+                dias diferentes. <br /><br /> Talvez cinco anos tenham sido necessários para
                 chegarmos a este ponto. Talvez simplesmente não fosse a altura
                 certa antes. Não sei. Mas gosto de pensar que, independentemente
                 do tempo que demorámos, acabámos por nos encontrar de uma
-                maneira que nenhum de nós estava à espera. E, se há algo que
-                quero que retires desta carta, é isto: Tu és importante. Muito
-                importante. Não apenas pela forma como me tratas, pelo que fazes
-                por mim ou pelos momentos bonitos que partilhamos. És importante
+                maneira que nenhum de nós estava à espera. <br /> E, se há algo que
+                quero que retires desta carta, é isto: <br /> <strong>Tu és importante. Muito
+                importante.</strong> <br /> <br />Não apenas pela forma como me tratas, pelo que fazes por mim ou pelos momentos bonitos que partilhamos. És importante
                 pela pessoa que és, pela tua essência, pela tua inteligência,
-                pela tua personalidade e por tudo aquilo que te torna única.
+                pela tua personalidade e por tudo aquilo que te torna única. <br />
                 Nunca quero que duvides de que és admirada, desejada, respeitada
-                e amada. E, se algum dia tiveres dúvidas, volta aqui. Mesmo que
+                e amada. <br /> E, se algum dia tiveres dúvidas, volta aqui. Mesmo que
                 seja só para rever as fotografias horríveis que escolhi de
                 propósito para este site. Kkkkk. Cada uma delas está aqui porque
                 faz parte de ti, e eu gosto até das versões tuas que tu própria
-                tentas esconder. Feliz 22.º aniversário, meu amor! ❤️ Que a vida
-                seja generosa contigo, que os teus sonhos encontrem caminhos
-                para se tornarem realidade e que nunca percas essa maneira tão
-                tua de ver o mundo. E que eu tenha a sorte de continuar a
+                tentas esconder. <br /><br /><br /> Feliz 22.º aniversário, meu amor! ❤️ <br /> Que a vida seja generosa contigo, que os teus sonhos encontrem caminhos para se tornarem realidade e que nunca percas essa maneira tão
+                tua de ver o mundo. <br /> E que eu tenha a sorte de continuar a
                 conhecer-te, a admirar-te, a fazer-te rir, a cuidar de ti e,
-                claro, a assistir de perto aos teus ataques ao frigorífico.
-                Gosto muito de ti, meu hamster. Mais do que costumo conseguir
-                dizer quando estás à minha frente. <span>Com amor, do teu idiota
+                claro, a assistir de perto aos teus ataques ao frigorífico. <br /><br />
+                Gosto muito de ti, meu hamster. <br /> Mais do que costumo conseguir
+                dizer quando estás à minha frente. <br /><br /> <span>Com amor, do teu idiota
                 preferido. ❤️</span>{" "}
               </p>
             </div>
