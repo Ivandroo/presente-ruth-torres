@@ -69,24 +69,22 @@ export default function Menu() {
                 {" "}
                 <Compass className="icon" /> Sonhos e Metas
               </h2>
-              <p>Conhecer França</p>
               <p>Viajar pelo mundo</p>
               <p>Ter dois filhos e um caxico</p>
               <p>Ser CEO de uma empresa</p>
-              <p>Ter uma biblioteca</p>
               <p>Cuidar de pessoas</p>
             </div>
             <div className="sobre-content-box">
               <h2>
                 <BookOpen className="icon" /> Artistas e Personagens
               </h2>
-              <p>Freida McFadden</p>
-              <p>Billie Eilish</p>
-              <p>Dope Music</p>
-              <p>SEKETXE</p>
-              <p>Xaden</p>
-              <p>Kellan</p>
-              <p>John</p>
+              <p>Karen Serena</p>
+              <p>Dijo</p>
+              <p>Edite</p>
+              <p>Gasmara</p>
+              <p>Enya</p>
+              <p>Lil by</p>
+              <p>Kelson</p>
             </div>
           </div>
         </div>
