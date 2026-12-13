@@ -85,6 +85,9 @@ export default function Menu() {
               <p>Enya</p>
               <p>Lil by</p>
               <p>Kelson</p>
+              <p>Aida</p>
+              <p>Africano</p>
+              <p>Kendrick</p>
             </div>
           </div>
         </div>
